@@ -1,6 +1,8 @@
-To configure the Delraprintr Nozzle Magazine first be sure to follow the setup instructions [Here](https://www.deltaprintr.com/docs/smt-nozzle-magazine/) 
+To configure the Delraprintr Nozzle Magazine first be sure to follow the setup instructions [Here](https://www.deltaprintr.com/docs/smt-nozzle-magazine/)
 
-Check [Youtube](https://youtu.be/hXowp3Mkohg) for examples of the Nozzle Magazine in action on a test system
+Too see the Nozzle Magazine and Controller in action on my test system check this out
+
+[![youtube](https://github.com/kbastronomics/nzmag/blob/main/images/2021-12-24_3-32-30.jpg)](https://youtu.be/hXowp3Mkohg "Click to Watch!")
 
 # **Configure the Nozzle Magazine Controller**
 
