@@ -52,6 +52,22 @@ M805 ; HOME POSITION IS CLOSED
 
 ![](https://github.com/kbastronomics/nzmag/blob/main/images/2021-12-24_1-39-30.jpg)
 
+The Default setting are now completed,  So now change the **Head Mountable** to your Actuator (**_Nozzle Magazine_** in the sample)
+and set the **ACTUATE_BOOLEAN_COMMAND**
+
+```
+{True:M804}{False:M805}
+```
+![](https://github.com/kbastronomics/nzmag/blob/main/images/2021-12-24_1-40-17.jpg)
+
+More to the **ACTUATOR_NOZZLE_COMMAND** setting and put in
+```
+M114
+````
+![](https://github.com/kbastronomics/nzmag/blob/main/images/2021-12-24_1-40-38.jpg)
+
+
+
 ## **Configure the Nozzle Actuator**
 
 ## **Testing the Actuator**
