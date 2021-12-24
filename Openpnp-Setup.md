@@ -62,11 +62,21 @@ and set the **ACTUATE_BOOLEAN_COMMAND**
 ```
 ![](https://github.com/kbastronomics/nzmag/blob/main/images/2021-12-24_1-40-17.jpg)
 
-More to the **ACTUATOR_NOZZLE_COMMAND** setting and put in
+Move to the **ACTUATOR_NOZZLE_COMMAND** setting and put in
 ```
 M114
 ````
 ![](https://github.com/kbastronomics/nzmag/blob/main/images/2021-12-24_1-40-38.jpg)
+
+**ACTUATOR_READ_REGEX** is the last one to setup
+
+```
+(?<Value>\w+)
+```
+![](https://github.com/kbastronomics/nzmag/blob/main/images/2021-12-24_1-40-59.jpg)
+
+Be sure to click apply to save your work
+
 
 
 
