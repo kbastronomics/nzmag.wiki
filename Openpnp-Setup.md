@@ -50,6 +50,12 @@ M805 ; HOME POSITION IS CLOSED
 
 ![](https://github.com/kbastronomics/nzmag/blob/main/images/2021-12-24_1-39-30.jpg)
 
+
+# **Configure the Nozzle Magazine Actuator**
+
+
+## **Back to the Gcodedriver to Finsish**
+
 The Default setting are now completed,  So now change the **Head Mountable** to your Actuator (**_Nozzle Magazine_** in the sample)
 and set the **ACTUATE_BOOLEAN_COMMAND**
 
@@ -78,7 +84,18 @@ Be sure to click apply to save your work
 
 ## **Configure the Nozzle Actuator**
 
+![](https://github.com/kbastronomics/nzmag/blob/main/images/2021-12-24_1-41-54.jpg)
+
+
 ## **Testing the Actuator**
+![](https://github.com/kbastronomics/nzmag/blob/main/images/2021-12-24_1-42-12.jpg)
+![](https://github.com/kbastronomics/nzmag/blob/main/images/2021-12-24_1-42-32.jpg)
+![](https://github.com/kbastronomics/nzmag/blob/main/images/2021-12-24_1-42-56.jpg)
+![](https://github.com/kbastronomics/nzmag/blob/main/images/2021-12-24_1-43-19.jpg)
+![](https://github.com/kbastronomics/nzmag/blob/main/images/2021-12-24_1-43-40.jpg)
+![](https://github.com/kbastronomics/nzmag/blob/main/images/2021-12-24_1-44-32.jpg)
+
+![Checking LOG](https://github.com/kbastronomics/nzmag/blob/main/images/2021-12-24_1-44-57.jpg)
 
 Too see the Nozzle Magazine and Controller in action on my test system check this out
 
