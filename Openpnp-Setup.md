@@ -33,8 +33,21 @@ Now we setup the initialization settings with the following in the **CONNECT_COM
 M220 S1000 A0 B0 ; Speed 1000, Acceleration 0, Brake 0
 M805 ; Start in the closed position
 ```
-
 ![]( https://github.com/kbastronomics/nzmag/blob/main/images/2021-12-24_1-38-46.jpg)
+
+For the **HOME_COMMAND** use as shown 
+```
+M805 ; HOME POSITION IS CLOSED
+```
+
+![](https://github.com/kbastronomics/nzmag/blob/main/images/2021-12-24_1-39-10.jpg)
+
+**HOME_COMPLETE_REGEX** use as shown
+```
+!OK
+```
+
+![](https://github.com/kbastronomics/nzmag/blob/main/images/2021-12-24_1-39-30.jpg)
 
 ## **Configure the Nozzle Actuator**
 
